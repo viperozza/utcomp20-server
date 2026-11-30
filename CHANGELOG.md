@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1] - 2026-11-30
+
+- Fixed a crash when zooming with the Lightning Gun on retail UT2004 build 3369.
+- Grouped the F5 UTComp settings by weapon and added a Lightning Gun scope opacity control.
+- Made the enhanced Shield Gun visuals opt-in by default. Players can adjust
+  their own and enemy shield brightness, enemy shield fill, and team and enemy colors.
+
 ## [2.1.0] - 2026-11-27
 
 - Added a custom Lightning Gun zoom scope.
@@ -61,6 +68,7 @@
 
 - Added the Damage Taken scoreboard recap.
 
+[2.1.1]: https://github.com/viperozza/utcomp20-server/releases/tag/v2.1.1
 [2.1.0]: https://github.com/viperozza/utcomp20-server/releases/tag/v2.1.0
 [2.0.5c]: https://github.com/viperozza/utcomp20-server/releases/tag/v2.0.5c
 [2.0.5b]: https://github.com/viperozza/utcomp20-server/releases/tag/v2.0.5b
